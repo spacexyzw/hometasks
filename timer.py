@@ -12,7 +12,7 @@ def start():
     try:
         seconds=int(text)
     except ValueError:
-        show("Введіть числове значення!","red")
+        show("Введіть ціле число секунд","red")
         return
     if seconds <= 0:
         show("Час має бути більшим за нуль","violet")
