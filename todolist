@@ -13,6 +13,7 @@ def read_task():
         count += 1
         show(f"Справ: {count}")
     else:
+        show("Напишіть справу", "red")
         return
 
     entry.delete(0, tk.END)
@@ -47,7 +48,7 @@ def delete_task():
     selected = listbox.curselection()
 
     if len(selected) == 0:
-        show("Спершу виберіть справу в списку", "blue")
+        show("Спершу виберіть справу в списку", "red")
         return
 
     index = selected[0]
