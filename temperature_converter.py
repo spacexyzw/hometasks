@@ -29,19 +29,19 @@ root = tk.Tk()
 root.title("Конвертер температури")
 
 label = tk.Label(text="Введіть температуру ", font=("Arial", 12))
-label.grid(row=1, column=0, columnspan=1, padx=8, pady=8)
+label.grid(row=0, column=0, padx=8, pady=8)
 
 entry = tk.Entry()
-entry.grid(row=1, column=2, columnspan=2, padx=8, pady=8)
+entry.grid(row=0, column=1, padx=8, pady=8)
 
 button_c2f = tk.Button(text="°C → °F", command = lambda: calculate("c2f"))
-button_c2f.grid(row=3, column=0, columnspan=2, padx=8, pady=8)
+button_c2f.grid(row=1, column=0, padx=8, pady=8)
 
 button_f2c = tk.Button(text="°F → °C", command = lambda: calculate("f2c"))
-button_f2c.grid(row=3, column=1, columnspan=2, padx=8, pady=8)
+button_f2c.grid(row=1, column=1, padx=8, pady=8)
 
 result = tk.Label(text="Тут буде результат", font=("Arial", 12))
-result.grid(row=5, columnspan=3, padx=8, pady=8)
+result.grid(row=2, column=0, columnspan=2, padx=8, pady=8)
 
 label = tk.Label(text="Щоб вийти з програми, нажміть q", font=("Arial", 8))
 label.grid(row=6, column=1, columnspan=2, padx=8, pady=8)
