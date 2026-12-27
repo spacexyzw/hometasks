@@ -15,6 +15,7 @@ def discount(percent):
         return
     if price < 0:
         show("Ціна не може бути від'ємною", "red")
+        return
     saving = round(price*percent/100, 2)
     new_price = round(price-saving, 2)
     show(f"Зі знижкою {percent}%: {new_price} грн, економія {saving} грн", "black")
