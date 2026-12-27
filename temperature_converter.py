@@ -43,8 +43,8 @@ button_f2c.grid(row=1, column=1, padx=8, pady=8)
 result = tk.Label(text="Тут буде результат", font=("Arial", 12))
 result.grid(row=2, column=0, columnspan=2, padx=8, pady=8)
 
-label = tk.Label(text="Щоб вийти з програми, нажміть q", font=("Arial", 8))
-label.grid(row=6, column=1, columnspan=2, padx=8, pady=8)
+hint = tk.Label(text="Enter рахує °C → °F. Вийти: Esc, або q і Enter", font=("Arial", 8))
+hint.grid(row=3, column=0, columnspan=2, padx=8, pady=8)
 
 root.bind("<Return>", lambda event: calculate("c2f"))
 root.bind("<Escape>", lambda event: root.destroy())
