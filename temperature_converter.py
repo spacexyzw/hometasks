@@ -1,7 +1,7 @@
 import tkinter as tk
 
 def show(sentence, color="red"):
-    result.config(text=sentence, fg="red")
+    result.config(text=sentence, fg=color)
 
 def calculate(mode):
     text = entry.get().replace(",",".").strip()
@@ -17,10 +17,10 @@ def calculate(mode):
 
     if mode == "c2f":
         converted = number*9/5+32
-        result.config(text=f"{number} °C = {round(converted,1)}°F",fg="black")
+        show(f"{number} °C = {round(converted, 1)} °F", "black")
     elif mode =="f2c":
         converted = (number-32)*5/9
-        result.config(text=f"{number} °F = {round(converted,1)}°C",fg="black")
+        show(f"{number} °F = {round(converted, 1)} °C", "black")
 
     
 
